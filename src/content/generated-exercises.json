@@ -132,5 +132,208 @@
       },
       "notes": "AI 辅助审核：将挪威语等级修正为 A2，并将中文“很好”改为“不错”以匹配 good 的强度；建议仓库所有者合并前最终确认。"
     }
+  },
+  {
+    "id": "ai_20261129_everyday_01_9cfad1",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "work",
+    "levels": {
+      "en": "B1",
+      "no": "B1",
+      "zh": "B1"
+    },
+    "variants": {
+      "en": [
+        "I need to finish this report before the meeting, so I can't take a break right now.",
+        "I have to get this report done before the meeting, so I can't take a break at the moment."
+      ],
+      "no": [
+        "Jeg må gjøre ferdig denne rapporten før møtet, så jeg kan ikke ta pause akkurat nå.",
+        "Jeg må bli ferdig med denne rapporten før møtet, så jeg kan ikke ta pause akkurat nå."
+      ],
+      "zh": [
+        "我得在会议前完成这份报告，所以现在不能休息。",
+        "我得在会议前把这份报告做完，所以现在不能休息。"
+      ]
+    },
+    "tags": [
+      "work",
+      "obligation",
+      "time_clause",
+      "cause_effect"
+    ],
+    "notes": [
+      {
+        "term": "gjøre ferdig",
+        "text": "“完成、做完”；在挪威语中常与 rapport、arbeid 等搭配，表示把任务做到结束。"
+      },
+      {
+        "term": "før møtet",
+        "text": "“在会议之前”；før 后可接名词短语，若接从句则通常使用正常陈述词序。"
+      },
+      {
+        "term": "ta pause",
+        "text": "“休息一下”；固定搭配，否定形式 kan ikke ta pause 表示“不能休息”。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-29T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-29T14:01:07.462Z",
+      "score": 15,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Tag 'time_clause' is inaccurate: 'before the meeting' is a temporal prepositional phrase, not a clause."
+    }
+  },
+  {
+    "id": "ai_20261129_academic_02_d27693",
+    "type": "sentence_translation",
+    "track": "academic",
+    "topic": "writing",
+    "levels": {
+      "en": "B2",
+      "no": "B2",
+      "zh": "B2"
+    },
+    "variants": {
+      "en": [
+        "In the discussion section, the authors acknowledge that the sample size may limit how far the findings can be generalized.",
+        "In the discussion section, the authors acknowledge that the sample size may limit the extent to which the findings can be generalized."
+      ],
+      "no": [
+        "I drøftingsdelen erkjenner forfatterne at utvalgets størrelse kan begrense hvor langt funnene kan generaliseres.",
+        "I diskusjonsdelen erkjenner forfatterne at størrelsen på utvalget kan begrense i hvilken grad funnene kan generaliseres."
+      ],
+      "zh": [
+        "在讨论部分，作者承认样本量可能会限制研究结果的可推广程度。",
+        "在讨论部分，作者承认样本量可能限制研究结果能在多大程度上推广。"
+      ]
+    },
+    "tags": [
+      "academic_writing",
+      "research_methods",
+      "hedging",
+      "noun_clause"
+    ],
+    "notes": [
+      {
+        "term": "acknowledge",
+        "text": "“承认、指出”；学术写作中常用于谨慎承认研究局限，语气比 admit 更正式。"
+      },
+      {
+        "term": "the extent to which",
+        "text": "“在多大程度上”；引导名词性从句，常用于讨论限制、影响或可推广性。"
+      },
+      {
+        "term": "sample size",
+        "text": "“样本量”；研究方法中的固定搭配，常与 limit、be small/large 等连用。"
+      },
+      {
+        "term": "generalize the findings",
+        "text": "“推广研究结果”；generalize 常与 findings、results 搭配，表示把结论应用到更大范围。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-29T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-29T14:01:07.462Z",
+      "score": 15,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Note for 'the extent to which' incorrectly describes it as introducing a noun clause; it is a noun phrase with a relative clause."
+    }
+  },
+  {
+    "id": "ai_20261129_everyday_03_258d68",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "society",
+    "levels": {
+      "en": "C1",
+      "no": "C1",
+      "zh": "C1"
+    },
+    "variants": {
+      "en": [
+        "Although the new policy is intended to make public transport more affordable, many residents worry that it will not address the underlying problem of unreliable services.",
+        "Even though the new policy is meant to make public transport more affordable, many residents are concerned that it will not tackle the underlying problem of unreliable services."
+      ],
+      "no": [
+        "Selv om den nye politikken er ment å gjøre kollektivtransporten mer overkommelig, er mange innbyggere bekymret for at den ikke vil løse det underliggende problemet med upålitelige tjenester.",
+        "Den nye politikken skal gjøre kollektivtransporten mer overkommelig, men mange innbyggere er bekymret for at den ikke vil ta tak i det underliggende problemet med upålitelige tjenester."
+      ],
+      "zh": [
+        "尽管新政策旨在让公共交通更可负担，许多居民仍担心它不会解决服务不可靠这一根本问题。",
+        "虽然新政策是为了让公共交通更可负担，但许多居民担心它无法应对服务不可靠的深层问题。"
+      ]
+    },
+    "tags": [
+      "society",
+      "public_policy",
+      "concession_clause",
+      "public_transport"
+    ],
+    "notes": [
+      {
+        "term": "be intended to",
+        "text": "“旨在、意图是”；正式表达政策或措施目的，挪威语常用 være ment å。"
+      },
+      {
+        "term": "underlying problem",
+        "text": "“根本问题、深层问题”；underlying 强调隐藏在表面之下的原因，常与 problem、cause 搭配。"
+      },
+      {
+        "term": "address",
+        "text": "“应对、处理”；比 solve 更强调着手处理问题，不一定表示彻底解决。"
+      },
+      {
+        "term": "Selv om",
+        "text": "“尽管”；引导让步从句，主句常用倒装词序，如 er mange innbyggere ...。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-29T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-29T14:01:07.462Z",
+      "score": 15,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Variant 1 translates English 'address' as Norwegian 'løse' and Chinese '解决' (solve), which is stronger than 'address'; align with 'ta tak i'/'应对' or change the English to 'solve'."
+    }
   }
 ]
