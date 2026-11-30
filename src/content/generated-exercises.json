@@ -132,5 +132,212 @@
       },
       "notes": "AI 辅助审核：将挪威语等级修正为 A2，并将中文“很好”改为“不错”以匹配 good 的强度；建议仓库所有者合并前最终确认。"
     }
+  },
+  {
+    "id": "ai_20261130_everyday_01_438542",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "daily",
+    "levels": {
+      "en": "B2",
+      "no": "B2",
+      "zh": "B2"
+    },
+    "variants": {
+      "en": [
+        "By the time I finally got to work this morning, the meeting had already been going on for twenty minutes.",
+        "By the time I finally reached the office this morning, the meeting had already been running for twenty minutes."
+      ],
+      "no": [
+        "Da jeg endelig kom på jobb i morges, hadde møtet allerede pågått i tjue minutter.",
+        "Da jeg omsider nådde fram til kontoret i morges, hadde møtet allerede holdt på i tjue minutter."
+      ],
+      "zh": [
+        "今天早上我终于到办公室时，会议已经开了二十分钟了。",
+        "等我今天早上终于赶到办公室的时候，会议已经进行了二十分钟。"
+      ]
+    },
+    "tags": [
+      "daily_routine",
+      "punctuality",
+      "past_perfect_continuous",
+      "time_clauses"
+    ],
+    "notes": [
+      {
+        "term": "by the time",
+        "text": "引导时间状语从句，表示“到……的时候”；主句常用过去完成时或过去完成进行时。"
+      },
+      {
+        "term": "had been going on",
+        "text": "过去完成进行时，强调在另一个过去动作之前已持续进行的动作。"
+      },
+      {
+        "term": "pågått / holdt på",
+        "text": "挪威语中均可表示“持续进行”；pågått 更正式，holdt på 更口语。"
+      },
+      {
+        "term": "已经……了",
+        "text": "汉语常用“已经……了”对应英语过去完成进行时，突出动作持续到某一过去时间点。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-30T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-30T14:01:18.611Z",
+      "score": 16,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "All three languages align well; natural B2 phrasing, accurate notes, and sensible tags."
+    }
+  },
+  {
+    "id": "ai_20261130_academic_02_9d0c60",
+    "type": "sentence_translation",
+    "track": "academic",
+    "topic": "conference",
+    "levels": {
+      "en": "C1",
+      "no": "C1",
+      "zh": "C1"
+    },
+    "variants": {
+      "en": [
+        "During the conference session, the presenter acknowledged that the preliminary findings, while promising, were based on a sample too small to support broad conclusions.",
+        "During the conference session, the speaker acknowledged that although the preliminary findings were promising, the sample was too small to support broad conclusions."
+      ],
+      "no": [
+        "I løpet av konferanseøkten erkjente foredragsholderen at de foreløpige funnene, selv om de var lovende, bygget på et utvalg som var for lite til å underbygge generelle konklusjoner.",
+        "Under konferanseøkten erkjente foredragsholderen at de foreløpige funnene var lovende, men at utvalget var for lite til å underbygge generelle konklusjoner."
+      ],
+      "zh": [
+        "在会议环节中，演讲者承认，初步研究结果虽然令人鼓舞，但其所依据的样本量太小，无法支持广泛的结论。",
+        "在会议发言中，演讲者承认，初步结果虽然看起来很有希望，但样本量过小，不足以支持普遍性的结论。"
+      ]
+    },
+    "tags": [
+      "academic_conference",
+      "research_methods",
+      "sample_size",
+      "concession_clauses"
+    ],
+    "notes": [
+      {
+        "term": "acknowledge",
+        "text": "承认；学术语境中常表示作者或演讲者谨慎承认研究局限。"
+      },
+      {
+        "term": "while promising",
+        "text": "while + 形容词/名词可作让步，意为“虽然……”。"
+      },
+      {
+        "term": "be based on",
+        "text": "表示“依据、建立在……之上”；本句指结论所依据的样本。"
+      },
+      {
+        "term": "utvalg / underbygge",
+        "text": "挪威语 utvalg 指“样本”，underbygge 指“支持、佐证（结论）”。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-30T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-30T14:01:18.611Z",
+      "score": 14,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Chinese variant 2 renders 'conference session' as '会议发言' (conference speech), which shifts the setting.; The note for 'be based on' incorrectly says the conclusions are based on the sample; in the sentence, the preliminary findings are based on the sample."
+    }
+  },
+  {
+    "id": "ai_20261130_everyday_03_83ad81",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "opinion",
+    "levels": {
+      "en": "C2",
+      "no": "C2",
+      "zh": "C2"
+    },
+    "variants": {
+      "en": [
+        "Much as I appreciate the convenience of online shopping, I can't help feeling that it has made us less patient in other areas of life.",
+        "While I do appreciate how convenient online shopping is, I can't help but feel that it has made us less patient in other areas of life."
+      ],
+      "no": [
+        "Uansett hvor praktisk jeg synes netthandel er, kan jeg ikke fri meg fra følelsen av at det har gjort oss mindre tålmodige på andre områder i livet.",
+        "Selv om jeg setter stor pris på hvor praktisk netthandel er, kan jeg ikke unngå å føle at det har gjort oss mindre tålmodige på andre områder i livet."
+      ],
+      "zh": [
+        "尽管我很欣赏网上购物的便利，但我还是忍不住觉得，它让我们在生活的其他方面变得没那么有耐心了。",
+        "尽管我确实很欣赏网购的便利，但我还是不禁觉得，它让我们在生活的其他方面变得没那么有耐心了。"
+      ]
+    },
+    "tags": [
+      "opinion_expression",
+      "concession",
+      "online_shopping",
+      "nuanced_stance"
+    ],
+    "notes": [
+      {
+        "term": "Much as",
+        "text": "引导让步状语从句，意为“尽管、虽然”，语气较正式。"
+      },
+      {
+        "term": "can't help feeling / can't help but feel",
+        "text": "两者都表示“忍不住觉得”；后接动名词或动词原形。"
+      },
+      {
+        "term": "fri meg fra følelsen",
+        "text": "挪威语固定表达，字面“无法使自己摆脱这种感觉”，即“忍不住觉得”。"
+      },
+      {
+        "term": "不禁 / 忍不住",
+        "text": "汉语中均可表达不由自主地产生某种感受；不禁稍书面，忍不住更口语。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-11-30T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-11-30T14:01:18.611Z",
+      "score": 14,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Norwegian variant 1 'Uansett hvor praktisk jeg synes netthandel er' shifts 'Much as I appreciate the convenience' to 'no matter how practical I find online shopping'.; The note on 'can't help feeling / can't help but feel' is ambiguous about which construction takes a gerund versus a bare infinitive."
+    }
   }
 ]
