@@ -132,5 +132,213 @@
       },
       "notes": "AI 辅助审核：将挪威语等级修正为 A2，并将中文“很好”改为“不错”以匹配 good 的强度；建议仓库所有者合并前最终确认。"
     }
+  },
+  {
+    "id": "ai_20261201_everyday_01_1d0713",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "society",
+    "levels": {
+      "en": "C1",
+      "no": "C1",
+      "zh": "C1"
+    },
+    "variants": {
+      "en": [
+        "Although the local government has invested in public transport, many residents still feel that services in outlying areas are inadequate.",
+        "Even though the municipality has invested in public transport, many residents still feel that services in outlying areas are inadequate."
+      ],
+      "no": [
+        "Selv om kommunen har investert i kollektivtransport, føler mange innbyggere fortsatt at tilbudet i utkantstrøkene er utilstrekkelig.",
+        "Mange innbyggere føler fortsatt at tilbudet i utkantstrøkene er utilstrekkelig, selv om kommunen har investert i kollektivtransport."
+      ],
+      "zh": [
+        "尽管当地政府已经投资公共交通，许多居民仍然觉得偏远地区的服务不够完善。",
+        "虽然当地政府在公共交通上投入了资金，但许多居民仍认为偏远地区的服务不足。"
+      ]
+    },
+    "tags": [
+      "society",
+      "public_transport",
+      "concession_clauses",
+      "c1_grammar"
+    ],
+    "notes": [
+      {
+        "term": "Selv om ... fortsatt",
+        "text": "“尽管……仍然……”；Selv om 引导让步从句，主句常用 fortsatt 强调对比。"
+      },
+      {
+        "term": "føler at",
+        "text": "“觉得/认为”；føle at 后接完整从句，比 mene at 更强调主观感受。"
+      },
+      {
+        "term": "utilstrekkelig",
+        "text": "“不够的、不充分的”；C1 常用形容词，常与 tilbud、service 等抽象名词搭配。"
+      },
+      {
+        "term": "utkantstrøkene",
+        "text": "“偏远地区”；utkantstrøk 的定复数形式，指城市或地区外围地带。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-12-01T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-12-01T14:01:28.331Z",
+      "score": 16,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "All variants preserve meaning and register; Norwegian and Chinese are natural; notes are accurate and tags are complete."
+    }
+  },
+  {
+    "id": "ai_20261201_academic_02_4e93a5",
+    "type": "sentence_translation",
+    "track": "academic",
+    "topic": "review",
+    "levels": {
+      "en": "C2",
+      "no": "C2",
+      "zh": "C2"
+    },
+    "variants": {
+      "en": [
+        "Although the review provides a useful synthesis of recent studies, it devotes surprisingly little attention to the methodological limitations of the evidence it cites.",
+        "The review offers a useful synthesis of recent studies, yet it pays surprisingly little attention to the methodological limitations of the evidence it cites."
+      ],
+      "no": [
+        "Selv om gjennomgangen gir en nyttig syntese av nyere studier, vier den overraskende liten oppmerksomhet til de metodiske begrensningene ved evidensen den viser til.",
+        "Gjennomgangen gir en nyttig syntese av nyere studier, men den vier overraskende liten oppmerksomhet til de metodiske begrensningene ved evidensen den viser til."
+      ],
+      "zh": [
+        "尽管这篇综述对近期研究作了有益的整合，但它对所引证据的方法论局限性关注少得令人意外。",
+        "这篇综述对近期研究作了有益的整合，然而它对所引证据的方法论局限性关注之少令人意外。"
+      ]
+    },
+    "tags": [
+      "academic_review",
+      "synthesis",
+      "methodological_limitations",
+      "relative_clauses",
+      "c2_writing"
+    ],
+    "notes": [
+      {
+        "term": "devote attention to",
+        "text": "“把注意力放在……上”；学术写作常用搭配，后可接名词短语。"
+      },
+      {
+        "term": "the evidence it cites",
+        "text": "“它所引用的证据”；it cites 是省略关系代词 that/which 的定语从句，修饰 evidence。"
+      },
+      {
+        "term": "vier oppmerksomhet til",
+        "text": "挪威语固定搭配，意为“把注意力放在……上”；注意 vier 后接宾语，再接 til。"
+      },
+      {
+        "term": "metodiske begrensninger",
+        "text": "“方法论局限性”；学术评论中常用复数，与 evidens、studier 等搭配。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-12-01T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-12-01T14:01:28.331Z",
+      "score": 16,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Academic C2 sentence is well aligned across languages; notes correctly explain the relative clause and Norwegian collocation."
+    }
+  },
+  {
+    "id": "ai_20261201_everyday_03_bb2c2e",
+    "type": "sentence_translation",
+    "track": "everyday",
+    "topic": "introductions",
+    "levels": {
+      "en": "A1",
+      "no": "A1",
+      "zh": "A1"
+    },
+    "variants": {
+      "en": [
+        "Hello, I am new here, and I do not know many people yet.",
+        "Hi, I'm new here, and I don't know many people yet."
+      ],
+      "no": [
+        "Hei, jeg er ny her, og jeg kjenner ikke mange ennå.",
+        "Hei, jeg er ny her, og jeg kjenner ennå ikke mange."
+      ],
+      "zh": [
+        "你好，我是新来的，还不认识很多人。",
+        "你好，我刚来这里，还不认识多少人。"
+      ]
+    },
+    "tags": [
+      "introductions",
+      "present_tense",
+      "negation",
+      "a1_speaking"
+    ],
+    "notes": [
+      {
+        "term": "jeg er ny her",
+        "text": "“我是新来的”；ny 表示“新的”，her 表示“这里”。"
+      },
+      {
+        "term": "kjenner ikke mange",
+        "text": "“不认识很多人”；kjenne 用于“认识人”，否定词 ikke 放在动词后。"
+      },
+      {
+        "term": "ennå",
+        "text": "“还（没有）”；常与否定搭配，表示到目前为止尚未发生。"
+      },
+      {
+        "term": "还不",
+        "text": "中文“还不”表示到目前仍未，和 ennå 的否定用法对应。"
+      }
+    ],
+    "origin": "ai",
+    "generatedAt": "2026-12-01T00:00:00.000Z",
+    "model": "maggie",
+    "review": {
+      "status": "needs_changes",
+      "reviewer": "maggie-auto-review",
+      "reviewedAt": "2026-12-01T14:01:28.331Z",
+      "score": 15,
+      "checklist": {
+        "semanticAlignment": false,
+        "naturalness": false,
+        "levelFit": false,
+        "registerFit": false,
+        "grammar": false,
+        "notesAccuracy": false,
+        "originality": false,
+        "technical": false
+      },
+      "notes": "Chinese variant 2 uses “我刚来这里” (I just came here), adding a 'just arrived' detail not present in the EN/NO variants “I am new here” / “jeg er ny her”."
+    }
   }
 ]
